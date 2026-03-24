@@ -1,0 +1,92 @@
+\section*{Solució inequacions}
+
+\begin{enumerate}
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    \item Resolució de la inequació
+    \[
+        |x - |x-2|| < 3.
+    \]
+
+    Estudiarem casos segons el valor de $x$.
+
+    \subsubsection*{Cas 1: $x \ge 2$}
+    En aquest cas, $|x-2| = x-2$. Per tant,
+    \[
+        |x - (x-2)| = |2| = 2 < 3,
+    \]
+    que és cert per a tot $x \ge 2$.
+
+    \subsubsection*{Cas 2: $x < 2$}
+    En aquest cas, $|x-2| = 2 - x$. Per tant,
+    \[
+        |x - (2-x)| = |2x - 2| < 3.
+    \]
+    Dividint per $2$,
+    \[
+        |x - 1| < \frac{3}{2},
+    \]
+    que equival a
+    \[
+        -\frac{3}{2} < x - 1 < \frac{3}{2},
+    \]
+    \[
+        -\frac{1}{2} < x < \frac{5}{2}.
+    \]
+    Però en aquest cas imposam $x < 2$, i per tant queda:
+    \[
+        -\frac12 < x < 2.
+    \]
+
+    \subsubsection*{Solució final}
+    Sumant els dos intervals:
+    \[
+        \boxed{
+            -\frac12 < x < \frac52
+        }.
+    \]
+
+    %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+    \item Determinació del conjunt de punts que satisfà
+    \[
+        x^2 - ax \le 2, \qquad a\in\mathbb{R}.
+    \]
+
+    Reescrivim la desigualtat com:
+    \[
+        x^2 - ax - 2 \le 0.
+    \]
+
+    Resolem primer l'equació associada:
+    \[
+        x^2 - ax - 2 = 0.
+    \]
+
+    Aplicant la fórmula quadràtica:
+    \[
+        x = \frac{a \pm \sqrt{a^2 + 8}}{2}.
+    \]
+
+    Definim les dues arrels:
+    \[
+        x_1 = \frac{a - \sqrt{a^2 + 8}}{2}, \qquad
+        x_2 = \frac{a + \sqrt{a^2 + 8}}{2}.
+    \]
+
+    Com que el coeficient de $x^2$ és positiu, la paràbola obre cap amunt i la desigualtat
+    \[
+        x^2 - ax - 2 \le 0
+    \]
+    és certa entre les arrels.
+
+    \subsubsection*{Solució final}
+    \[
+        \boxed{
+            \frac{a - \sqrt{a^2 + 8}}{2}
+            \;\le\;
+            x
+            \;\le\;
+            \frac{a + \sqrt{a^2 + 8}}{2}
+        }.
+    \]
+
+\end{enumerate}
